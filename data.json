@@ -1,0 +1,6 @@
+[
+  {"id": 1, "title": "Python: функции и модули", "category": "программирование", "amount": 4, "completed": false},
+  {"id": 2, "title": "Математика: пределы", "category": "математика", "amount": 2, "completed": true},
+  {"id": 3, "title": "Английский: Present Perfect", "category": "языки", "amount": 3, "completed": true},
+  {"id": 4, "title": "Python: работа с файлами", "category": "программирование", "amount": 5, "completed": false}
+]
